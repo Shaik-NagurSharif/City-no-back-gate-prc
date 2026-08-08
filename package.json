@@ -1,0 +1,27 @@
+{
+  "name": "city-no-back-gate-prc",
+  "version": "1.0.0",
+  "description": "City Project with node backend for Practice",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "dev": "tsx watch src/index.ts"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Shaik-NagurSharif/City-no-back-gate-prc.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "Apache-2.0",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/Shaik-NagurSharif/City-no-back-gate-prc/issues"
+  },
+  "homepage": "https://github.com/Shaik-NagurSharif/City-no-back-gate-prc#readme",
+  "devDependencies": {
+    "@types/node": "^26.2.0",
+    "tsx": "^4.23.11",
+    "typescript": "^7.0.2"
+  }
+}
