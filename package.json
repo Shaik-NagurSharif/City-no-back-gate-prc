@@ -2,14 +2,14 @@
   "name": "city-no-back-gate-prc",
   "version": "1.0.0",
   "description": "City Project with node backend for Practice",
-  "main": "index.js",
+  "main": "dist/index.js",
   "scripts": {
     "build": "tsc",
     "test:process": "tsx src/01-process-object.ts",
     "test": "echo \"Error: no test specified\" && exit 1",
     "dev": "tsx watch src/index.ts",
     "migration": "",
-    "start": "tsx src/index.ts"
+    "start": "node dist/index.js"
   },
   "repository": {
     "type": "git",
