@@ -1,0 +1,65 @@
+{
+  "compilerOptions": {
+    /* Target & Environment */
+    /* Compile to modern ES runtime features (Node 18+). */
+    "target": "ES2022",
+    /* Include standard library types for the chosen target. */
+    "lib": ["ES2022"],
+
+    /* Modules */
+    /* Use NodeNext for Node.js-aware ESM/CJS resolution (preserves package.json "type"). */
+    "module": "NodeNext",
+    "moduleResolution": "NodeNext",
+    /* Allow importing JSON files with `import data from './file.json'`. */
+    "resolveJsonModule": true,
+
+    /* Emit / Output */
+    /* Source directory for TypeScript files. */
+    "rootDir": "./src",
+    /* Compiled JS output directory. */
+    "outDir": "./dist",
+    /* Generate source maps for debugging (recommended for server-side debugging). */
+    "sourceMap": true,
+    /* Strip comments from emitted JS. */
+    "removeComments": true,
+    /* Emit .d.ts type declaration files for consumers (useful if packaging). */
+    "declaration": true,
+    /* Emit declaration maps to correlate .d.ts to source. */
+    "declarationMap": true,
+    /* Enable incremental builds for faster recompiles. */
+    "incremental": true,
+
+    /* Type Checking */
+    /* Enables all strict type-checking options (includes noImplicitAny, strictNullChecks, etc.). */
+    "strict": true,
+    /* Forces index access such as arr[x] to include `undefined` in the type unless checked. */
+    "noUncheckedIndexedAccess": true,
+    /* Report errors on unused local variables to keep code clean. */
+    "noUnusedLocals": true,
+    /* Report errors on unused function parameters. */
+    "noUnusedParameters": true,
+    /* Prevent fallthrough in switch statements (catch bug-prone code). */
+    "noFallthroughCasesInSwitch": true,
+    /* Treat optional properties' types exactly (distinguish missing vs undefined). */
+    "exactOptionalPropertyTypes": true,
+
+    /* Interop & Module Constraints */
+    /* Emit helpers for compatibility between CommonJS and ESM imports. */
+    "esModuleInterop": true,
+    /* Enforce consistent file name casing across imports (Windows vs Unix safety). */
+    "forceConsistentCasingInFileNames": true,
+    /* Ensure each file can be transpiled in isolation (required by some toolchains). */
+    "isolatedModules": true,
+
+    /* Advanced / Performance */
+    /* Skip checking declaration files to speed up builds (safe for most projects). */
+    "skipLibCheck": true,
+    "types": ["node"]
+  },
+
+  /* Include all TypeScript source files under src/ */
+  "include": ["src/**/*"],
+
+  /* Exclude dependencies and build outputs from compilation. */
+  "exclude": ["node_modules", "dist"]
+}
