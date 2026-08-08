@@ -4,9 +4,11 @@
   "description": "City Project with node backend for Practice",
   "main": "index.js",
   "scripts": {
+    "build": "tsc",
+    "test:process": "tsx src/01-process-object.ts",
     "test": "echo \"Error: no test specified\" && exit 1",
     "dev": "tsx watch src/index.ts",
-    "migration":"",
+    "migration": "",
     "start": "tsx src/index.ts"
   },
   "repository": {
@@ -22,8 +24,13 @@
   },
   "homepage": "https://github.com/Shaik-NagurSharif/City-no-back-gate-prc#readme",
   "devDependencies": {
+    "@types/express": "^5.0.6",
     "@types/node": "^26.2.0",
     "tsx": "^4.23.11",
     "typescript": "^7.0.2"
+  },
+  "dependencies": {
+    "dotenv": "^17.4.2",
+    "express": "^5.2.1"
   }
 }
